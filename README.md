@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hola, soy Santiago Villaseñor 👋
 
-<!--
-**Yuma-sg/Yuma-sg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Diseñador UI & E-commerce Senior | Figma, Shopify y CRO**
+📍 Aguascalientes, México — trabajo remoto / híbrido
 
-Here are some ideas to get you started:
+Soy diseñador visual con 8 años de experiencia en e-commerce: landings,
+banners, Shopify, email y contenido. Además programo en React como apoyo
+al diseño: no solo diseño la interfaz, también la construyo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Lo que hago
+
+- 🎨 **Diseño UI en Figma** — interfaces, design systems, prototipos
+- 🛒 **E-commerce en Shopify** — landings, checkout, apps, CRO
+- 📈 **CRO y pauta** — landings para Dell, Lenovo y Alienware
+  (hasta 15 landings por marca al mes en Full Office)
+- ⚛️ **Frontend (React)** — en aprendizaje activo, como apoyo al diseño
+
+## Proyectos
+
+- **Carflow (citastallerwrap)** — app web para talleres de wrap: control
+  de citas y cotizador automático (Next.js + TypeScript + Prisma +
+  PostgreSQL). Mi proyecto más completo como desarrollador.
+- **Valet Check-In** — app de valet parking en vivo: registro de coches,
+  ticket con QR y aviso desde la mesa al valet (Vite + React + Firebase).
+  En vivo: https://valet-el-almacen.vercel.app
+- **Detallando Ags** — sitio de mi negocio de detailing a domicilio,
+  en React + Vite: slider antes/después, efecto de limpieza con canvas
+  y cotizador en 3 toques por WhatsApp.
+- **La-Agencia** — landing de mi agencia de marketing y diseño web:
+  diseño gráfico, UX/UI y frontend (Next.js 14).
+  En vivo: https://la-agencia-ags.vercel.app
+- **serviciosvvm** — sitio web para asesoría gastronómica a restaurantes
+  y emprendedores, hecho para un negocio real.
+- **SV-Portfolio** — mi portafolio profesional como página web, en vivo
+  en Vercel.
+
+## Dónde verme
+
+- 🎨 Portafolio: https://www.behance.net/gallery/258060653/Portfolio-2026
+- 💼 LinkedIn: https://www.linkedin.com/in/santiago-villaseñor-0350151a0
+
+## Dato que me representa
+
+En Toys diseñé e implementé un sistema de control y auditoría por
+vehículo que redujo 60% el desperdicio de insumos.
