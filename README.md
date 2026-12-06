@@ -9,9 +9,9 @@ al diseño: no solo diseño la interfaz, también la construyo.
 
 ## Lo que hago
 
-- 🎨 **Diseño UI en Figma** — interfaces, design systems, prototipos
-- 🛒 **E-commerce en Shopify** — landings, checkout, apps, CRO
-- 📈 **CRO y pauta** — landings para Dell, Lenovo y Alienware
+- 🎨 **Diseño UI en Figma y Adobe XD** — interfaces, design systems, prototipos
+- 🛒 **E-commerce en Shopify, WIX, TiendNube, etc** — landings, checkout, apps, CRO
+- 📈 **CRO y pauta** — landings para Dell, Lenovo, HP, Stylos, Alienware, etc.
   (hasta 15 landings por marca al mes en Full Office)
 - ⚛️ **Frontend (React)** — en aprendizaje activo, como apoyo al diseño
 
