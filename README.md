@@ -41,5 +41,4 @@ al diseño: no solo diseño la interfaz, también la construyo.
 
 ## Dato que me representa
 
-En Toys diseñé e implementé un sistema de control y auditoría por
-vehículo que redujo 60% el desperdicio de insumos.
+En Toys diseñé una bitácora de control por vehículo para medir y servir la cantidad exacta de insumos por servicio; medido con el jefe, el gasto bajó 60% y el restock pasó de mensual a cada 2-3 meses.
