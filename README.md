@@ -1,6 +1,6 @@
 # Hola, soy Santiago Villaseñor 👋
 
-**Diseñador UI & E-commerce Senior | Figma, Shopify y CRO**
+**Diseñador UI & E-commerce Senior**
 📍 Aguascalientes, México — trabajo remoto / híbrido
 
 Soy diseñador visual con 8 años de experiencia en e-commerce: landings,
