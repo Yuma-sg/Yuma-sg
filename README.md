@@ -22,7 +22,7 @@ al diseño: no solo diseño la interfaz, también la construyo.
   PostgreSQL). Mi proyecto más completo como desarrollador.
 - **Valet Check-In** — app de valet parking en vivo: registro de coches,
   ticket con QR y aviso desde la mesa al valet (Vite + React + Firebase).
-  En vivo: https://valet-el-almacen.vercel.app
+  En vivo: https://valet-el-almacen.vercel.app (Pregunta por la clave si quieres verla)
 - **Detallando Ags** — sitio de mi negocio de detailing a domicilio,
   en React + Vite: slider antes/después, efecto de limpieza con canvas
   y cotizador en 3 toques por WhatsApp.
